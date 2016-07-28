@@ -3,20 +3,20 @@
 ##  Origin - Master Tree
 
 ***
-###  _GDD
+###  [_GDD](https://github.com/eliasdimorais/vc2DGame/tree/master/_GDD)
 * Arquivo do Game Design Document (GDD) versão antiga e nova
 * Arquivo com História do Jogo 
 
 ***
-###  _TCC
+###  [_TCC](https://github.com/eliasdimorais/vc2DGame/tree/master/_TCC)
 * Contém os arquivos destinados às disciplinas de Trabalho de Conclusão de curso:
 1. Proposta
  1.   Versão .docx
  1.   Versão .pdf
- 1.   Ficha de Orientação
+1.   Ficha de Orientação
 
 
 ***
-###  NONDA
+###  [NONDA](https://github.com/eliasdimorais/vc2DGame/tree/master/NONDA)
 * Pasta do Projeto onde estão armazenado os códigos do jogo
 
