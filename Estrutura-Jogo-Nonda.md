@@ -1,6 +1,6 @@
 # **Estrutura de pastas - Desenvolvimento do Jogo Mobile 2D** 
 ***
-##  Origin - Base
+##  Origin - Master Tree
 
 ***
 ###  _GDD
