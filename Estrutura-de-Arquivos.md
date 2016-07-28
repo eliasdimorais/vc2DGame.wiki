@@ -6,7 +6,8 @@
 ###  [_GDD](https://github.com/eliasdimorais/vc2DGame/tree/master/_GDD)
 > GDD
 * Arquivo do Game Design Document (GDD) versão antiga e nova
-* Arquivo com História do Jogo 
+* Arquivo com História do Jogo
+* [GDD mais recente .pdf](https://github.com/eliasdimorais/vc2DGame/tree/master/_GDD/Nonda-GDD-Elias v1.0.pdf) 
 
 ***
 ###  [_TCC](https://github.com/eliasdimorais/vc2DGame/tree/master/_TCC)
