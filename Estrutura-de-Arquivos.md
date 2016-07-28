@@ -10,11 +10,11 @@
 
 ***
 ###  [_TCC](https://github.com/eliasdimorais/vc2DGame/tree/master/_TCC)
->  Contém os arquivos destinados às disciplinas de Trabalho de Conclusão de curso:
-1. Proposta
- 1.   Versão .docx
- 1.   Versão .pdf
-1.   Ficha de Orientação
+>  Contém os arquivos destinados às disciplinas de Trabalho de Conclusão de Curso:  
+1. Proposta  
+ 1.  .docx  
+ 1.  .pdf  
+1. Ficha de Autorização Orientador
 
 
 ***
