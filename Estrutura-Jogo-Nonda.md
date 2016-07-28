@@ -11,10 +11,12 @@
 ###  _TCC
 * Contém os arquivos destinados às disciplinas de Trabalho de Conclusão de curso:
 1. Proposta
-1.1  Versão .docx
-1.2  Versão .pdf
+ 1.   Versão .docx
+ 1.   Versão .pdf
+ 1.   Ficha de Orientação
 
 
 ***
 ###  NONDA
+* Pasta do Projeto onde estão armazenado os códigos do jogo
 
