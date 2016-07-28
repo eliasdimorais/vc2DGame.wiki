@@ -18,7 +18,7 @@
 
 ***
 ###  [NONDA](https://github.com/eliasdimorais/vc2DGame/tree/master/NONDA)
-* Pasta do Projeto onde estão armazenado os códigos do jogo
+* Pasta do Projeto onde estão armazenados todo os arquivos (arte, sounds, fontes, animações, etc)
 1. Assets
  1. [Sprites](https://github.com/eliasdimorais/vc2DGame/tree/master/NONDA/Assets/Sprites)
  1. [_Scripts](https://github.com/eliasdimorais/vc2DGame/tree/master/NONDA/Assets/_Scripts)
